@@ -12,6 +12,7 @@ I'm an International Business student with a minor in Management Information Sys
 
 ## Technologies I'm Learning
 - HTML and CSS
+- JavaScript
 - Java
 - Python
 - SQL
